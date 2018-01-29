@@ -8,7 +8,7 @@ No other requirements than SNMP read community
 
 ###
 Download latest version from [github](https://github.com/Cacti/plugin_mactrack),
-unzip it and copy the resulting directory into <cacti_path>/plugins/mactrack.
+unzip it and copy the resulting directory into <cacti_path>/plugins/
 
 Make sure the directory name is "mactrack".
 
