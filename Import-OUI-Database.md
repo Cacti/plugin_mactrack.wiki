@@ -27,6 +27,6 @@ This option requires internet access so if for some reason your server cannot ac
 
 * Looking at the OUI Database
 
-![OUI DB](https://github.com/jpobeda/plugin_mactrack/blob/develop/docs/images/mt_import_oui.png)
+![OUI DB](https://github.com/cacti/plugin_mactrack/blob/develop/docs/images/mt_import_oui.png)
 
 Now when you go to any of the TABs that display MAC information, you'll see the MAC Vendor name next to it.
