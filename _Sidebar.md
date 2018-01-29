@@ -10,6 +10,7 @@
        * [Import Device Types](https://github.com/cacti/plugin_mactrack/wiki/Import-Device-Types)
        * [Rescan Device Types](https://github.com/cacti/plugin_mactrack/wiki/Rescan-Device-Types)
     * [Add Sites](https://github.com/cacti/plugin_mactrack/wiki/Add-sites)
+       * [Add Sites](https://github.com/Cacti/plugin_mactrack/wiki/Export-Sites-Counters)
     * [Import OUI DB](https://github.com/cacti/plugin_mactrack/wiki/Import-OUI-Database)
     * [SNMP Set Options](https://github.com/cacti/plugin_mactrack/wiki/SNMP-Set-Options)
  * [Troubleshooting](https://github.com/cacti/plugin_mactrack/wiki/Troubleshooting)
