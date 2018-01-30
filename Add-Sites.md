@@ -14,6 +14,8 @@ And finally we can go to Device Tracking > Devices and see the current status
 
 Since the poller hasn't run yet, we see our device as unknown and with all counters empty.
 
+You can manually scan device types to match new devices as shown in [Rescan Device Types](https://github.com/cacti/plugin_mactrack/wiki/Rescan-Device-Types)
+
 After the first run you should start seeing something
 
 ![Devices#1](https://github.com/cacti/plugin_mactrack/blob/develop/docs/images/mt_devices-1.png)
