@@ -1,0 +1,1 @@
+![Dot1x TAB](https://github.com/Cacti/plugin_mactrack/blob/develop/docs/images/mt_view_dot1x.png)
