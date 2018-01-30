@@ -21,5 +21,5 @@
    * [IP Address](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
    * [MAC Addresses](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
    * [Interfaces](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [Dot1x](https://github.com/Cacti/plugin_mactrack/blob/develop/docs/images/mt_view_dot1x.png)
+   * [Dot1x](https://github.com/Cacti/plugin_mactrack/wiki/Dot1x-TAB)
 
