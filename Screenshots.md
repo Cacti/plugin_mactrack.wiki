@@ -10,4 +10,4 @@ MAC Addresses
 
 Interfaces
 
-Dot1x
+[802.1x](https://github.com/Cacti/plugin_mactrack/blob/develop/docs/images/mt_view_dot1x.png)
