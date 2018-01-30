@@ -1,4 +1,4 @@
-One of the mandatory step to start setting Mactrack up is to create sites where we are going to allocate our Mactrack devices.
+One of the mandatory steps to start setting Mactrack up is to create sites where we are going to allocate our Mactrack devices.
 
 ![Add Site](https://github.com/cacti/plugin_mactrack/blob/develop/docs/images/mactrack_wiki_sites-1.png)
 
