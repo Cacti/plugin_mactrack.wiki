@@ -15,11 +15,4 @@
     * [SNMP Set Options](https://github.com/cacti/plugin_mactrack/wiki/SNMP-Set-Options)
  * [Troubleshooting](https://github.com/cacti/plugin_mactrack/wiki/Troubleshooting)
  * [Screenshots](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [Sites](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [Devices](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [IP Ranges](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [IP Address](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [MAC Addresses](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [Interfaces](https://github.com/cacti/plugin_mactrack/wiki/Screenshots)
-   * [Dot1x](https://github.com/Cacti/plugin_mactrack/wiki/Dot1x-TAB)
 
