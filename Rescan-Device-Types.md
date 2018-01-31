@@ -1,3 +1,1 @@
-Rescan Device Types
-
-Work in progress
+**<p align="center">Rescan Device Types</p>**
