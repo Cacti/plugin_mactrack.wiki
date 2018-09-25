@@ -19,13 +19,12 @@ Provide key information to help Device Tracking detect the type of device. The w
 
 When you open a device in Cacti, you normally see the following on top of the page.
 
-`System: Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 12.2(53)SE2, RELEASE SOFTWARE (fc3)Technical Support: http://www.cisco.com/techsupportCopyright (c) 1986-2010 by Cisco Systems, Inc.Compiled Wed 21-Apr-10 05:52 by prod_rel_team`
-
-`Uptime: 3176562306`
-
-`Hostname: myswitch101.com`
-
-`ObjectID: .1.3.6.1.4.1.9.1.696`
+```markdown
+System: Cisco IOS Software, C2960 Software (C2960-LANBASEK9-M), Version 12.2(53)SE2, RELEASE SOFTWARE (fc3)Technical Support: http://www.cisco.com/techsupportCopyright (c) 1986-2010 by Cisco Systems, Inc.Compiled Wed 21-Apr-10 05:52 by prod_rel_team
+Uptime: 3176562306
+Hostname: myswitch101.com
+ObjectID: .1.3.6.1.4.1.9.1.696
+```
 
 What you want to make Mactrack look at is something like "C2960" which quickly identify the hardware platform. Don't waste your time try to match something different or more complex like "12.2(53)SE2".
 * Vendor SNMP Object ID Match
