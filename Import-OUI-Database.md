@@ -13,17 +13,14 @@ This option requires internet access so if for some reason your server cannot ac
 * Go to <cacti_path>/plugins/mactrack
   *  Assuming that you have copied the file to /tmp
 
+```console
 [root@mycactiserver mactrack]#php mactrack_import_ouidb.php -f=/tmp/out.txt
-
-`Getting OUI Database from the IEEE`
-
-`OUI Database Download from IEEE Complete`
-
-`........................`
-
-`There were '23126' Entries Added/Updated in the database.`
-
-`There were '0' Records Removed from the database.`
+Getting OUI Database from the IEEE
+OUI Database Download from IEEE Complete
+........................
+There were '23126' Entries Added/Updated in the database.
+There were '0' Records Removed from the database.
+```
 
 * Looking at the OUI Database
 
