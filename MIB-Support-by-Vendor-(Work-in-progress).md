@@ -17,7 +17,7 @@ All current 3COM functions make use of standard MIBs BRIDGE-MIB and IF-MIB.
 - MIBs BRIDGE-MIB
 - IF-MIB
 
-# Cabletron System
+# Cabletron System acquired by [Extreme Networks](https://www.extremenetworks.com)
 
 [Deprecated](https://en.wikipedia.org/wiki/Cabletron_Systems)
 
@@ -88,3 +88,45 @@ OID | Object name | MIB Name
 1.3.6.1.4.1.9.9.656.1.4.1.1.4 | cafSessionClientAddress | CISCO-AUTH-FRAMEWORK-MIB
 1.3.6.1.4.1.9.9.656.1.4.1.1.6 | cafSessionDomain | CISCO-AUTH-FRAMEWORK-MIB
 1.3.6.1.4.1.9.9.656.1.4.1.1.5 | cafSessionStatus | CISCO-AUTH-FRAMEWORK-MIB
+
+# Dell
+
+All current Dell functions make use of standard MIBs BRIDGE-MIB and IF-MIB.
+
+## get_dell_dot1q_switch_ports
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+
+## get_base_dell_dot1qFdb_ports
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+
+# Dlink
+
+All current Dlink functions make use of standard MIBs BRIDGE-MIB and IF-MIB.
+
+## get_dlink_l2_switch_ports
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+- Q-BRIDGE-MIB
+
+## get_dlink_l2_dot1dTpFdbEntry_ports
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+- Q-BRIDGE-MIB
+
+# Enterasys acquired by [Extreme Networks](https://www.extremenetworks.com/)
+
+It seems to be mainly be making use of Standard MIBs but there are also other OIDs around `1.3.6.1.4.1.52.4.1`
+
+---
+Note: review needed. Maybe consolidate them onto `mactrack_extreme.php`
+
+# Extreme
+
+- EXTREME-SYSTEM-MIB
+
