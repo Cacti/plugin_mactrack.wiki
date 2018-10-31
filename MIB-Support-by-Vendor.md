@@ -1,3 +1,22 @@
+# 3COM
+
+All current 3COM functions make use of standard MIBs BRIDGE-MIB and IF-MIB.
+
+## complete_3com_ifName
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+
+## get_3Com_dot1dTpFdbEntry_ports
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+
+## get_3Com_base_dot1dTpFdbEntry_ports
+
+- MIBs BRIDGE-MIB
+- IF-MIB
+
 # Cabletron System
 
 [Deprecated](https://en.wikipedia.org/wiki/Cabletron_Systems)
@@ -22,7 +41,11 @@ OID | MIB
 
 Cisco functions make use of several standard MIBs like BRIDGE-MIB or IF-MIB but they also make use of Cisco MIBs as described below.
 
-If you are having issues
+If you are having issues on getting the data for these functions, make sure your device supports the MIB described depending on the function you are declaring.
+
+[Cisco SNMP Object Navigator](https://snmp.cloudapps.cisco.com/Support/SNMP/do/BrowseOID.do?)
+
+[Cisco MIB Locator](https://mibs.cloudapps.cisco.com/ITDIT/MIBS/MainServlet)
 
 ## get_catalyst_dot1dTpFdbEntry_ports
 
@@ -36,8 +59,6 @@ OID | MIB Name
 1.3.6.1.4.1.9.9.68.1.5.1.1.1 | CISCO-VLAN-MEMBERSHIP-MIB
 1.3.6.1.4.1.9.5.1.4.1.1.4 | CISCO-STACK-MIB
 1.3.6.1.4.1.9.5.1.9.3.1.8 | CISCO-STACK-MIB
-1.3.6.1.2.1.17.1.2.0 | BRIDGE-MIB
-1.3.6.1.2.1.17.1.4.1.2 | BRIDGE-MIB
 
 ## get_IOS_dot1dTpFdbEntry_ports
 
@@ -46,11 +67,8 @@ OID | MIB Name
 1.3.6.1.4.1.9.9.46.1.3.1.1.2 | CISCO-VTP-MIB
 1.3.6.1.4.1.9.9.46.1.3.1.1.4 | CISCO-VTP-MIB
 1.3.6.1.4.1.9.9.46.1.6.1.1.14 | CISCO-VTP-MIB
-1.3.6.1.2.1.2.2.1.1 | IF-MIB
 1.3.6.1.4.1.9.9.87.1.4.1.1.37 | CISCO-C2900-MIB
 1.3.6.1.4.1.9.9.68.1.5.1.1.1 | CISCO-VLAN-MEMBERSHIP-MIB
-1.3.6.1.2.1.17.1.2.0 | BRIDGE-MIB
-1.3.6.1.2.1.17.1.4.1.2 | BRIDGE-MIB
 
 ## get_cisco_dhcpsnooping_table
 
@@ -60,7 +78,6 @@ OID | MIB Name
 1.3.6.1.4.1.9.9.46.1.3.1.1.2 | CISCO-VTP-MIB
 1.3.6.1.4.1.9.9.46.1.3.1.1.4 | CISCO-VTP-MIB
 1.3.6.1.4.1.9.9.380.1.4.1.1.4 | CISCO-DHCP-SNOOPING-MIB
-1.3.6.1.2.1.17.4.3.1.1 | BRIDGE-MIB
 
 ## get_cisco_dot1x_table
 
