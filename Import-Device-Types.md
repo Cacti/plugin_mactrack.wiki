@@ -1,6 +1,6 @@
 **<p align="center">Import Device Types</p>**
 
-Now you have got something to import from this how we do it
+Now you have got something to import from, this is how we do it
 
 ![Import Device Types](https://github.com/Cacti/plugin_mactrack/blob/develop/docs/images/mt_dts_import.png)
 
